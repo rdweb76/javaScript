@@ -1,0 +1,40 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Object</title>
+</head>
+<body>
+    
+<script>
+
+    // let fname = "Rajat";
+    // let lname = " Kumar";
+    // let course = "B.sc";
+    // let age = 26;
+
+    // function detail(par1 ,par2 , par3){
+    //     let fullname =  par1 + par2 ;
+    //     return ` My ${fullname} Course ${par3} and age ${age}`;
+    // }
+
+    // console.log(detail(fname , lname, course))
+
+    let fname = "Rajat";
+    let lname = " Kumar";
+    let course = "B.sc";
+   
+
+    function detail(par1 ,par2 , par3){
+        let fullname =  par1 + par2 ;
+        return {fullname , par3 };
+    }
+
+        let name = detail(fname , lname, course)
+    console.log(name.fullname)
+    console.log(name.par3)
+    console.log(detail(fname , lname, course))
+</script>
+</body>
+</html>
