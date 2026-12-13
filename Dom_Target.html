@@ -1,0 +1,85 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>OOP</title>
+</head>
+
+<body>
+
+    <h1 class="class" >CLASS</h1>
+    
+    <h1 id="id1" class="class class1">ID</h1>
+    
+    <p id="id2" class="class class2">Hello <span style="display: none;">World</span></p>
+
+    <hr style="height: 5px; background-color:red ; width: 70%; ">
+    
+    
+<script>
+
+            // textContent = Hello World
+            // innerText = Hello 
+            // innerHTML = Hello <span style="display: none;">World</span>
+            // value = Input, textarea (या) select की Value
+
+    <!-- one element -->
+
+                // First Element or Null
+    
+    query1 = document.querySelector(".class") // Class
+    query2 = document.querySelector("#id1") // Id
+    query3 = document.querySelector("p").textContent // 
+    query3 = document.querySelector("p").innerText // 
+
+    console.log(query1)
+    console.log(query3)
+    
+// -----------------------------------------------------------------------   
+    
+                //  One Element or Null
+                
+    show3 = document.getElementById("id2").textContent // id
+    show3 = document.getElementById("id1").innerText // id
+    
+    console.log(show3)
+
+// ------------------------------------------------------------------------
+
+                // NodeList
+                        // forEach 
+                        // for
+                        // for of 
+        
+                    
+    class1 = document.querySelectorAll(".class") // class
+    id1 = document.querySelectorAll("#id1") // id
+    h1 = document.querySelectorAll("h1") // Tag
+    
+    class1.forEach(element => {
+        // console.log(element.innerText)
+    });
+    // console.log(class1)
+
+// -------------------------------------------------------------------------
+
+                // HTMLCollection
+                        // for
+                        // for of
+                        // forEach
+
+    h1 = document.getElementsByTagName("h1") // Tag
+    
+    class1 = document.getElementsByClassName('class1') // Class
+
+    for(let i = 0; i < h1.length; i++){
+        // console.log(h1[i].textContent)
+    }
+                
+
+</script>
+</body>
+
+</html>

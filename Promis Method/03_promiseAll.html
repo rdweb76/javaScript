@@ -1,0 +1,116 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Promise.all</title>
+</head>
+<body>
+    <h1 style="text-align: center;">Promise.All()</h1>
+<script>
+
+        // 01 ----- Practice _________
+
+/*    const p1 = new Promise(function(res , rej){
+        setTimeout(()=>{
+            console.log('P1 Function Run...');
+            res(10);
+            rej('Faild p1');
+        },1000);
+    });
+    const p2 = new Promise(function(res , rej){
+        setTimeout(()=>{
+            console.log('P2 Function Run...')
+            res(20)
+            rej('Faild p2')
+        }, 2000)
+    })
+    const p3 = new Promise(function(res , rej){
+        setTimeout(()=>{
+            console.log('P3 Function Run...')
+            res(50)
+            rej('Faild p3')
+        })
+    })
+    
+    Promise.all([p1, p2, p3])
+*/
+
+        // --------  02 Stap __________
+/*
+
+        const p1 = new Promise(function(res , rej){
+        setTimeout(()=>{
+            console.log('P1 Function Run...');
+            res(10);
+            rej('Faild p1');
+        },1000);
+    });
+    const p2 = new Promise(function(res , rej){
+        setTimeout(()=>{
+            console.log('P2 Function Run...')
+            res(20)
+            rej('Faild p2')
+        }, 2000)
+    })
+    const p3 = new Promise(function(res , rej){
+        setTimeout(()=>{
+            console.log('P3 Function Run...')
+            res(50)
+            rej('Faild p3')
+        })
+    })
+    
+    Promise.all([p1, p2, p3])
+        .then(function(result){
+            console.log(result)
+            let sum = 0;
+            for(let i = 0; i < result.length; i++  ){
+                console.log(result[i])
+                sum += result[i]
+            }
+            console.log(sum)
+        })
+        .catch(function(error){
+            console.log(error)
+        })
+*/
+
+        const p1 = new Promise(function(res , rej){
+        setTimeout(()=>{
+            console.log('P1 Function Run...');
+            res(10);
+            rej('Faild p1');
+        },1000);
+    });
+    const p2 = new Promise(function(res , rej){
+        setTimeout(()=>{
+            console.log('P2 Function Run...')
+            // res()
+            rej('Faild p2')
+        }, 2000)
+    })
+    const p3 = new Promise(function(res , rej){
+        setTimeout(()=>{
+            console.log('P3 Function Run...')
+            res(50)
+            rej('Faild p3')
+        })
+    })
+    
+    Promise.all([p1, p2, p3])
+        .then(function(result){
+            console.log(result)
+            let sum = 0;
+            for(let i = 0; i < result.length; i++  ){
+                console.log(result[i])
+                sum += result[i]
+            }
+            console.log(sum)
+        })
+        .catch(function(error){
+            console.log(`Error : ${error}   `)
+    })
+</script>
+</body>
+</html>

@@ -1,0 +1,26 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Spread</title>
+</head>
+<body>
+    
+<script>
+    function sum(name , ...args){ // Rest_Operatore
+        let sum = 0;
+        for(let i in args){
+            sum += args[i];
+        }
+        document.write(name + " ");
+        document.write(sum);
+        console.log(name + sum);
+    }
+
+    let totle = [10,10,20] 
+
+    sum("Rajat" , ...totle) // Spread_Operatore
+</script>
+</body>
+</html>

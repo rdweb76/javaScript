@@ -1,0 +1,31 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>OOP</title>
+</head>
+<body>
+    
+<script>
+    class student{
+        constructor(name){ // constructor method
+            this.namee = name
+            console.log('hello constructore' + name)
+        }
+        hello(){ // Prototype method
+            console.log('hello method' + this.namee );
+        }
+        
+        static mystatic(){ // Static method
+            console.log('static method')
+        }
+    }
+    
+    let a = new student('  rajat'); // Constructor
+    a.namee = ' karan';             // Prototype
+    a.hello()                       // Static
+    student.mystatic();
+</script>
+</body>
+</html>

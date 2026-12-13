@@ -1,0 +1,95 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Promise All</title>
+</head>
+<body>
+    <h1 style="text-align: center;">Promise All</h1>
+<script>
+            // __________ 01 Test ___________
+/*    
+    let All_promise = function(Para1, Para2){
+        return function(res , rej){
+
+            setTimeout(() => {
+                res(Para2)
+                rej('Mission Faild')
+                console.log(`My Name : ${Para1} and Age ${Para2}`)
+            }, Para2 * 100);
+        }
+    }
+    let p1 = new Promise(All_promise('Rajat',25))
+    let p2 = new Promise(All_promise('Divya',24))
+    let p3 = new Promise(All_promise('Riya',17))
+
+    Promise.all([p1,p2,p3])
+        .then(function(result){
+            console.log(result)
+        })
+        .catch(function(error){
+            console.log(error)
+        })
+*/
+        // ___________ 02 Test ________________
+
+/*       
+    let All_promise = function(Para1, Para2){
+        return function(res , rej){
+
+            setTimeout(() => {
+                res(Para2)
+                rej('Mission Faild')
+                console.log(`My Name : ${Para1} and Age ${Para2}`)
+            }, Para2 * 100);
+        }
+    }
+    let p1 = new Promise(All_promise('Rajat',25))
+    let p2 = new Promise(All_promise('Divya',24))
+    let p3 = new Promise(All_promise('Riya',17))
+    
+    let totleAge = 0;
+    Promise.all([p1,p2,p3])
+    .then(function(result){
+            for(let i in result){
+                totleAge += result[i]
+            }
+            console.log(`total Age = ${totleAge}`)
+            console.log(result)
+        })
+        .catch(function(error){
+            console.log(error)
+        })
+*/
+
+            // ___________ 03 Test _________ 
+
+    let All_promise = function(arg1 , arg2){
+        return function(res , rej){
+           setTimeout(()=>{
+            res(`${arg1} of ${arg2}`)
+            rej(`function reject : ${arg2}`)
+            console.log(arg2)
+           }, arg2 * 100 )
+        }
+    }
+
+    let p1 = new Promise(All_promise("First", 10))
+    let p2 = new Promise(All_promise("Second", 20))
+    let p3 = new Promise(All_promise("Third", 30))
+
+    Promise.all([p1 , p2 , p3])
+        .then((result)=> {
+            console.log(result)
+            for (const key in result) {
+                
+                const element = result[key];
+                console.log(element)
+                
+            }
+        } )
+        .catch((reject)=> console.log(reject))
+</script>
+</body>
+</html>

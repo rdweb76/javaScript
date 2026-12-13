@@ -1,0 +1,37 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Oops</title>
+</head>
+<body>
+    <h1>Oops</h1>
+<script>
+    class Oops{
+        constructor(na){
+            this.na = na
+            console.log(`${ na}  `)
+        }
+        hello(n){
+            this.n = n
+            console.log(`${n} and ${this.na}`)
+        }
+        hello2(n2){
+            this.n2 = n2
+            console.log(n2)
+        }
+        static methodd(o){
+            console.log(`${a.na} and ${a.n} and ${a.n2} and ${o}`)
+        }
+    }
+
+
+    let a = new Oops(' this is Constructor' )
+    let b = new Oops(' this is Constructor' )
+    a.hello('this is hello')
+    a.hello2('this is hello2')
+    Oops.methodd("staic method")
+</script>
+</body>
+</html>

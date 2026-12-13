@@ -1,0 +1,53 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Inheritance</title>
+</head>
+<body>
+    <!-- <h2>Interitance</h2> -->
+
+<script>
+    class clint{
+        constructor(name , age , salary){
+            this.naam = name;
+            this.age = age;
+            this.salary = salary;
+            document.write(`<h2> constructor method clint ${name}</h2>`)
+        }
+        employ(){
+            document.write(`<h1>hello clint employ ${this.naam}</h1>
+                    Name : ${this.naam} <br>
+                    Age  : ${this.age} <br>
+                    Salary : ${this.salary} <br>
+            `)
+        }
+    }
+
+    class agent extends clint{
+        employ(){
+            let ta = 1000;
+            let pa = 200;
+            let totel = ta + pa + this.salary ; 
+           document.write(`<h1>hello clint employ ${this.naam}</h1>
+                    Name : ${this.naam} <br>
+                    Age  : ${this.age} <br>
+                    Salary : ${this.salary} <br>
+            `)
+        }
+        
+    }
+
+    class all extends agent{
+
+    }
+
+    let a  = new all('Rajat' , 25 , 20000);
+    // let b = new clint('Divya' , 24 , 22000)
+    a.employ();
+    // b.employ();
+  
+</script>
+</body>
+</html>

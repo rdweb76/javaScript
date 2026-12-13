@@ -1,0 +1,37 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Rest</title>
+</head>
+<body>
+ <h1>hello</h1>
+<script>
+
+    function sum(){
+        console.log(arguments)
+        let totle = 0;
+        
+        for(let i in arguments){
+            totle += arguments[i];
+        }
+        console.log(totle)
+    }
+
+    sum(10 ,10 ,39,48);
+    sum(10  ,39,48);
+
+    function resum(name , ...args){
+        document.write(name )
+        let sum = 0;
+        for(let i in args){
+            sum += args[i];
+        };
+        document.write(sum + " <br>");
+    }
+    resum('hello',10,35,48)
+    resum('rajat',10,3,8)
+</script>
+</body>
+</html>

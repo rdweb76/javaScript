@@ -1,0 +1,126 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Promise</title>
+</head>
+<body>
+<script>
+        // 0l ---------- Stape ---------
+
+    /* let compleate = false;
+    let prom = new Promise(function(resolve, reject){
+        if(compleate){
+            resolve('Compleate Promise')
+        }else{
+            reject('Not Compleate Promise')
+        }
+        
+    })
+    console.log(prom)*/
+
+        // 02 ------------- Stape ----------
+
+    /* function prom(compleate){
+        return new Promise(function (res , rej) {
+            if(compleate){
+                res('Resolve Function');
+            }else{
+                rej('Promise Faiil')
+            }
+        })
+    }
+   
+    console.log(prom(false)) */
+
+        // 03 -------------- Stape ------
+
+/*    function prom(compleate){
+        return new Promise(function (res , rej){
+            if(compleate){
+                res('Compleate Success')
+            }else{
+                rej('rejected i rejected')
+            }
+        })
+    }
+    let onfull = (result) =>{
+        console.log(result);
+    }
+    let onrej = (error) =>{
+        console.log(error);
+    }
+    prom(true).then(onfull).catch(onrej) */
+
+        // 04 ------------ Stape -----------
+
+/*    function prom(compleate){
+        return new Promise(function (res , rej){
+            console.log('please wait bro....')
+            setTimeout(() => {
+                if(compleate){
+                    res('Compleate yaar');
+                }else{
+                    rej('Rejectttt')
+                }
+            }, 2000);
+           
+        })
+    }
+    let onfull = (result)=>{
+        console.log(result)
+    }
+
+    let onrej = (error) =>{
+        console.log(error);
+    }
+
+    prom(false).then(onfull).catch(onrej);  */
+
+        // 05 ------------ Stape ---------------
+
+/*    function prom(a , b){
+        return new Promise(function(res , rej){
+            console.log('Pls Wait...');
+
+            setTimeout(function(){
+                if(a , b){
+                    res('Good Bhai');
+                }else{
+                    rej('Very Good Bro')
+                }
+            } , 1000)
+        });
+    }
+
+    prom('rajat' )
+    .then((result)=> console.log(result))
+    .catch((result)=> console.log(result))
+*/
+
+        // 06 ----------- Stape ----------
+
+    function prom(a , b){
+        return new Promise(function(res , rej){
+            console.log('Pls Wait...');
+            let c = a + b
+            setTimeout(function(){
+                if(a , b){
+                    res(`Your Ans : ${c}`);
+                }else{
+                    rej('I Thought You did a mistack.')
+                }
+            } , 1000)
+        });
+    }
+
+    prom(4 , 5)
+    .then((result)=> console.log(result))
+    .catch((result)=> console.log(result))
+
+
+    
+</script>
+</body>
+</html>
