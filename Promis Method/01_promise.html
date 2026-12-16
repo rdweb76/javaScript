@@ -9,7 +9,8 @@
 <script>
         // 0l ---------- Stape ---------
 
-    /* let compleate = false;
+    let compleate = false;
+
     let prom = new Promise(function(resolve, reject){
         if(compleate){
             resolve('Compleate Promise')
@@ -18,13 +19,13 @@
         }
         
     })
-    console.log(prom)*/
+    // console.log(prom)
 
         // 02 ------------- Stape ----------
 
-    /* function prom(compleate){
+    function prom1(arr){
         return new Promise(function (res , rej) {
-            if(compleate){
+            if(arr){
                 res('Resolve Function');
             }else{
                 rej('Promise Faiil')
@@ -32,34 +33,34 @@
         })
     }
    
-    console.log(prom(false)) */
+    // console.log(prom1(compleate))
 
         // 03 -------------- Stape ------
 
-/*    function prom(compleate){
+    function prom2(arg){
         return new Promise(function (res , rej){
-            if(compleate){
+            if(arg){
                 res('Compleate Success')
             }else{
                 rej('rejected i rejected')
             }
         })
     }
-    let onfull = (result) =>{
+    let onful = (result) =>{
         console.log(result);
     }
-    let onrej = (error) =>{
+    let onreje = (error) =>{
         console.log(error);
     }
-    prom(true).then(onfull).catch(onrej) */
+    // prom2(compleate).then(onful).catch(onreje)
 
         // 04 ------------ Stape -----------
 
-/*    function prom(compleate){
+    function prom3(arg){
         return new Promise(function (res , rej){
             console.log('please wait bro....')
             setTimeout(() => {
-                if(compleate){
+                if(arg){
                     res('Compleate yaar');
                 }else{
                     rej('Rejectttt')
@@ -76,11 +77,11 @@
         console.log(error);
     }
 
-    prom(false).then(onfull).catch(onrej);  */
+    // prom3(compleate).then(onfull).catch(onrej);  
 
         // 05 ------------ Stape ---------------
 
-/*    function prom(a , b){
+    function prom4(a , b){
         return new Promise(function(res , rej){
             console.log('Pls Wait...');
 
@@ -94,14 +95,14 @@
         });
     }
 
-    prom('rajat' )
+    prom4('rajat' )
     .then((result)=> console.log(result))
     .catch((result)=> console.log(result))
-*/
+
 
         // 06 ----------- Stape ----------
 
-    function prom(a , b){
+    function prom5(a , b){
         return new Promise(function(res , rej){
             console.log('Pls Wait...');
             let c = a + b
@@ -115,7 +116,7 @@
         });
     }
 
-    prom(4 , 5)
+    prom5(4 , 5)
     .then((result)=> console.log(result))
     .catch((result)=> console.log(result))
 

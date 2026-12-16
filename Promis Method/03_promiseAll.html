@@ -11,49 +11,53 @@
 
         // 01 ----- Practice _________
 
-/*    const p1 = new Promise(function(res , rej){
-        setTimeout(()=>{
+
+    const p1 = new Promise(function(res, rej){
+        setTimeout(() => {
             console.log('P1 Function Run...');
             res(10);
-            rej('Faild p1');
-        },1000);
+            rej('Failed p1');
+        }, 1000);
     });
-    const p2 = new Promise(function(res , rej){
-        setTimeout(()=>{
-            console.log('P2 Function Run...')
-            res(20)
-            rej('Faild p2')
-        }, 2000)
-    })
-    const p3 = new Promise(function(res , rej){
-        setTimeout(()=>{
-            console.log('P3 Function Run...')
-            res(50)
-            rej('Faild p3')
-        })
-    })
-    
+
+    const p2 = new Promise(function(res, rej){
+        setTimeout(() => {
+            console.log('P2 Function Run...');
+            res(20);
+            rej('Failed p2');
+        }, 2000);
+    });
+
+    const p3 = new Promise(function(res, rej){
+        setTimeout(() => {
+            console.log('P3 Function Run...');
+            res(50);
+            rej('Failed p3');
+        }, 0);
+    });
+
     Promise.all([p1, p2, p3])
-*/
+        .then(result => console.log(result))
+        .catch(error => console.log(error));
 
         // --------  02 Stap __________
-/*
 
-        const p1 = new Promise(function(res , rej){
-        setTimeout(()=>{
-            console.log('P1 Function Run...');
-            res(10);
-            rej('Faild p1');
+
+    const pr1 = new Promise(function(res , rej){
+    setTimeout(()=>{
+        console.log('P1 Function Run...');
+        res(10);
+        rej('Faild p1');
         },1000);
     });
-    const p2 = new Promise(function(res , rej){
+    const pr2 = new Promise(function(res , rej){
         setTimeout(()=>{
             console.log('P2 Function Run...')
             res(20)
             rej('Faild p2')
         }, 2000)
     })
-    const p3 = new Promise(function(res , rej){
+    const pr3 = new Promise(function(res , rej){
         setTimeout(()=>{
             console.log('P3 Function Run...')
             res(50)
@@ -61,7 +65,7 @@
         })
     })
     
-    Promise.all([p1, p2, p3])
+    Promise.all([pr1, pr2, pr3])
         .then(function(result){
             console.log(result)
             let sum = 0;
@@ -74,23 +78,23 @@
         .catch(function(error){
             console.log(error)
         })
-*/
 
-        const p1 = new Promise(function(res , rej){
+
+        const pro1 = new Promise(function(res , rej){
         setTimeout(()=>{
             console.log('P1 Function Run...');
             res(10);
             rej('Faild p1');
         },1000);
     });
-    const p2 = new Promise(function(res , rej){
+    const pro2 = new Promise(function(res , rej){
         setTimeout(()=>{
             console.log('P2 Function Run...')
             // res()
             rej('Faild p2')
         }, 2000)
     })
-    const p3 = new Promise(function(res , rej){
+    const pro3 = new Promise(function(res , rej){
         setTimeout(()=>{
             console.log('P3 Function Run...')
             res(50)
@@ -98,7 +102,7 @@
         })
     })
     
-    Promise.all([p1, p2, p3])
+    Promise.all([pro1, pro2, pro3])
         .then(function(result){
             console.log(result)
             let sum = 0;

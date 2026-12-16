@@ -1,0 +1,13 @@
+[
+    {
+        "name"  : "Rajat Kumar",
+        "age"   : 23,
+        "city"  : "Kanpur"
+    },
+
+    {
+        "name"  : "Aman Kumar",
+        "age"   : 26,
+        "city"  : "jallabad"
+    }
+]
