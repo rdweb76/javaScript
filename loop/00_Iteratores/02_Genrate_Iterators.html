@@ -1,0 +1,40 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Genrate</title>
+</head>
+<body>
+<script>
+    let arr = [10 ,39 ,39 ,84];
+    function genrate(val){
+        let singnum = 0;
+        return {
+            onebyone(){
+               if(singnum < val.length){
+                return {
+                    value   : val[singnum++],
+                    done    : false
+                }
+               }else {
+                    return {
+                        value: undefined,
+                        done: true
+                    };
+}
+            }
+        }
+    }
+
+    let num = genrate(arr)
+    let numbers = num.onebyone()
+   
+
+while (!numbers.done) {
+    console.log(numbers);
+    numbers = num.onebyone();
+}
+</script>
+</body>
+</html>
