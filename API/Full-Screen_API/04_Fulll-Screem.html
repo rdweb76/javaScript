@@ -1,0 +1,28 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Backdrop</title>
+<style>
+    ::backdrop {
+    background-color: aqua;
+}
+</style>
+</head>
+<body>
+    <img src="/images/Scr.png" alt="banner" width="600px">
+    
+<script>
+    let img = document.getElementsByTagName('img')[0];
+    img.addEventListener('click', ()=>{
+        if(!document.fullscreenElement){
+            img.requestFullscreen();
+        }else{
+            document.exitFullscreen()
+        }
+    })
+    
+</script>
+</body>
+</html>

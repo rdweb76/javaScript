@@ -1,0 +1,31 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+</head>
+<body>
+    <video id="vidoe" src="/source/video/vidoe.mp4" controls height="500px"></video>
+    <button id="button">Toggle Picture in picture</button>
+
+<script>
+    let video = document.getElementById('vidoe');
+    let btn = document.getElementById('button');
+
+    btn.addEventListener('click', ()=>{
+        if(document.pictureInPictureElement){
+            document.exitPictureInPicture()
+        }else{
+            video.requestPictureInPicture()
+        }
+    })
+    video.addEventListener('enterpictureinpicture',()=>{
+        btn.textContent = 'Exit Picture in Picture'
+    })
+    video.addEventListener('leavepictureinpicture',()=>{
+        btn.textContent = 'Enter Picture in Picture'
+    })
+</script>
+</body>
+</html>

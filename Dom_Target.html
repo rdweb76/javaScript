@@ -31,8 +31,8 @@
     
     query1 = document.querySelector(".class") // Class
     query2 = document.querySelector("#id1") // Id
-    query3 = document.querySelector("p").textContent // 
-    query3 = document.querySelector("p").innerText // 
+    query3 = document.querySelector("p") // tag
+   
 
     // console.log(query1)
     // console.log(query3)
@@ -43,7 +43,7 @@
                 
     show3 = document.getElementById("id2") // id
     
-    console.log(show3)
+    // console.log(show3)
 
 // ------------------------------------------------------------------------
 
@@ -57,14 +57,10 @@
     id1 = document.querySelectorAll("#id1") // id
     h1 = document.querySelectorAll("h1") // Tag
     
-    class1.forEach(element => {
-        // console.log(element.innerText)
-    });
-    // console.log(class1)
 
 // -------------------------------------------------------------------------
 
-                // HTMLCollection
+                // HTMLCollection [0],[1],[2]
                         // for
                         // for of
                         // forEach
@@ -73,9 +69,11 @@
     
     class1 = document.getElementsByClassName('class1') // Class
 
-    for(let i = 0; i < h1.length; i++){
-        // console.log(h1[i].textContent)
-    }
+    // for(let i = 0; i < h1.length; i++){
+    //     // console.log(h1[i].textContent)
+    // }
+
+    console.log(h1)
                 
 
 </script>
