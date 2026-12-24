@@ -1,0 +1,49 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Live Location</title>
+</head>
+<body>
+    <h1>live</h1>
+
+    <p>
+        Open Your Current Live Location on Map
+        <button onclick="map()">Click</button>
+    </p>
+<script>
+        let mapWindow = null;
+    
+        function map() {
+    
+            mapWindow = window.open('about:blank', '_blank');
+    
+            navigator.geolocation.watchPosition(success, error, {
+                enableHighAccuracy: true
+            });
+    
+            function success(position) {
+    
+                const lat = position.coords.latitude;
+                const lng = position.coords.longitude;
+    
+                const url = `https://www.google.com/maps?q=${lat},${lng}`;
+    
+                if (mapWindow && !mapWindow.closed) {
+                    mapWindow.location.href = url;
+                }
+            }
+    
+            function error(err) {
+                console.log(err.message);
+            }
+        }
+
+    setTimeout(()=>{
+        navigator.geolocation.clearWatch(mapWindow)
+        console.log("close live Location")
+    },5000)
+</script>
+</body>
+</html>

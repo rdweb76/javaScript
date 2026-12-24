@@ -1,0 +1,27 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Vide Pouse</title>
+</head>
+<body>
+    <video src="/source/video/vidoe.mp4" autoplay width="450px" controls></video>
+
+<script>
+
+    let video = document.querySelector('video')
+
+    document.addEventListener('visibilitychange' , ()=>{
+       if(document.hidden){
+           video.pause();
+           console.log('Video Pouse');
+       }else{
+        video.play();
+        console.log("video Play")
+       }
+    })
+
+</script>
+</body>
+</html>

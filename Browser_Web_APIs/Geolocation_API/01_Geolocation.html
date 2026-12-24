@@ -1,0 +1,41 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Geolocation</title>
+</head>
+<body>
+    <h1>Geolocation</h1>
+    <button id="btn" >Btn</button>
+
+<script>
+    let btn = document.getElementById('btn');
+
+    btn.addEventListener('click',()=>{
+        navigator.geolocation.getCurrentPosition(success , error ,{
+            enableHighAccuracy : true,
+            timeout : 10000,
+            maximumAge : 0,
+        })
+    })
+
+    // Object = navigator.geolocation
+    // method = getCurrentPosition()
+    
+    function success(position){
+        const lat = position.coords.latitude
+        const long = position.coords.longitude
+
+        console.log("Lotitude : " , lat)
+        console.log("Longotude : " , long)
+        console.log("Accuracy : " , position.coords.accuracy)
+
+        console.log(position.toJSON())
+    }
+    function error(err){
+        console.warn(`ERROR(${err.code} : ${err.message})`)
+    }
+</script>
+</body>
+</html>

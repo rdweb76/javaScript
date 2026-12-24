@@ -1,0 +1,36 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Notification</title>
+</head>
+<body>
+    <h1>Notification Allow</h1>
+    <button>Get Permission</button>
+
+<script>
+    document.querySelector('button').addEventListener('click', async ()=>{
+        const permission = await Notification.requestPermission()
+
+        if(permission == "granted"){
+            const noti =  new Notification("Welcome !",{
+                body : "Thanks for enabling Notifaction",
+                image: "http://127.0.0.1:5500/source/images/Rajat.png",
+                icon : "http://127.0.0.1:5500/source/images/icon.png",
+
+            })
+            setTimeout(() => {
+                noti.close();
+            }, 6000);
+
+            noti.onclick = ()=>{
+                window.open('https://rajatkushwaha.pythonanywhere.com/')
+            }
+        }else{
+            alert("Notificatin Denied")
+        }
+    })
+</script>
+</body>
+</html>

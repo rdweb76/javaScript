@@ -1,0 +1,27 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Notification</title>
+</head>
+<body>
+    <h1>Notification</h1>
+   
+
+<script>
+//    Notification          // Object
+//    requestPermission()   // Methon
+
+    Notification.requestPermission().then(function(req){
+        console.log(req)
+
+        if(Notification.permission == 'granted'){
+            new Notification('Hello User')
+        }
+    })
+
+    
+</script>
+</body>
+</html>

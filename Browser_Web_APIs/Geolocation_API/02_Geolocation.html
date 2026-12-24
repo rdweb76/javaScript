@@ -1,0 +1,38 @@
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>My Location</title>
+</head>
+<body>
+    <h1>Geolocation</h1>
+
+    <p>
+        Open Your Current Location on Map
+        <button onclick="map()">Click</button>
+    </p>
+
+<script>
+    function map(){
+
+        navigator.geolocation.getCurrentPosition(success, error);
+
+        function success(position){
+
+            const lat = position.coords.latitude;
+            const lng = position.coords.longitude;
+
+            const url = `https://www.google.com/maps?q=${lat},${lng}`;
+
+            window.open(url, '_blank');
+        }
+
+        function error(err){
+            console.log(err.message);
+        }
+    }
+</script>
+</body>
+</html>
